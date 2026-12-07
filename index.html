@@ -262,6 +262,14 @@ footer{padding:36px 18px}
 @media(max-width:740px){.hero h1{margin-bottom:clamp(29px,7.6vw,47px)}
 }
 
+
+.cover-button .counter{position:absolute;bottom:12px;left:14px;color:#fff;background:#292a38e6;font-size:12px;font-weight:600;border-radius:4px;padding:4px 9px;display:flex;align-items:center;gap:7px}
+.cover-button .counter::before{content:"";width:12px;height:9px;border:1px solid #fff;border-radius:1px;box-shadow:-3px 3px 0 -2px #292a38,-3px 3px 0 -1px #fff}
+.cover-button .cover[src*="bim-"]{object-fit:contain;background:white}
+.controls.single{justify-content:center}.controls.single button{display:none}
+dialog img{height:min(67dvh,800px)}
+@media(max-width:740px){dialog img{height:auto;max-height:62dvh}.controls p{overflow-wrap:anywhere}.hero-role{max-width:100%}}
+@media(max-width:550px){.hero h1{margin-bottom:clamp(32px,8.5vw,47px)}}
 </style>
 </head><body>
 <a class="skip" href="#projects" data-t="skip">Ir a los proyectos</a>
@@ -270,9 +278,9 @@ footer{padding:36px 18px}
 <figure class="hero-portrait"><img alt="Francisco Ferro Despres" width="1000" height="1070" fetchpriority="high" src="assets/francisco-ferro-despres.webp"/></figure></div><div class="stats"><div><strong>10</strong> <span data-t="years">años de experiencia</span></div><div><span data-t="statsTech">Hidráulica · BIM · SIG</span></div><div><span data-t="statsGeo">Argentina y EE. UU.</span></div></div></div></div>
 
 <section id="projects"><div class="wrap"><h2 data-t="work">Mis proyectos</h2><p class="sub" data-t="workdesc">De los estudios de inundación en la provincia de Buenos Aires a la coordinación de redes en Estados Unidos.</p><div class="filters" id="filters"></div><div class="cards" id="cards"></div></div></section>
-<section class="skills" id="expertise"><div class="wrap"><h2 data-t="expertise">Cómo trabajo</h2><div class="skillgrid"><article class="skill"><h3 data-t="skills1">Hidrología e hidráulica</h3><p data-t="method1">Simulo lluvias y crecidas para ver dónde se acumula el agua y comparar alternativas de obra.</p><p class="software">HEC-RAS · HEC-HMS · EPA SWMM · HydroBID Flood · HEC-SSP · Storm &amp; Sanitary Analysis</p></article><article class="skill"><h3 data-t="skills2">Proyecto y coordinación BIM</h3><p data-t="method2">Modelo el terreno y las redes en 3D para revisar pendientes, cruces y conexiones antes de preparar los planos.</p><p class="software">AutoCAD · Civil 3D · Revit · Navisworks · InfraWorks · Dynamo</p></article><article class="skill"><h3 data-t="skills3">Análisis geográfico</h3><p data-t="method3">Cruzo relevamientos, imágenes y datos de elevación para delimitar cuencas y trazar recorridos de escurrimiento.</p><p class="software">QGIS · ArcGIS Pro · Power BI</p></article></div></div></section>
-<section id="about"><div class="wrap aboutgrid"><aside class="about-brand"><img src="assets/logo.png" alt="EFFE Ingeniería"/><p data-t="brandline">EFFE Ingeniería es la marca con la que trabajo como consultor independiente.</p></aside><div><h2 data-t="about">Sobre mí</h2><p data-t="abouttext">Me recibí de ingeniero civil en la Universidad Nacional de La Plata en 2016. Empecé en el Ministerio de Infraestructura de la Provincia de Buenos Aires, donde trabajé en desagües urbanos y obras sobre ríos y arroyos.</p><p data-t="aboutmore">Después coordiné modelos BIM en ENG y trabajé como consultor del BID en estudios de inundaciones en Mercedes y Bahía Blanca. Hoy, desde La Plata, formo parte del equipo de REGEN AEC y participo en proyectos de saneamiento y reúso de agua en Estados Unidos.</p><h3 data-t="education">Formación</h3><p data-t="degree">Ingeniero civil · Universidad Nacional de La Plata, 2016.</p><p data-t="master">Máster en Construction Project Management · Editeca, 2026. Programa completo, diploma en trámite.</p><p data-t="language">Español nativo · Inglés (EF SET C2 en comprensión lectora y auditiva).</p></div></div></section>
-<section class="skills" id="resume"><div class="wrap"><h2 data-t="cvtitle">Mi CV</h2><p class="sub" data-t="cvdesc">Podés consultar mi experiencia y formación en los dos idiomas.</p><div class="download-row"><a class="btn primary" data-t="english" href="Resume_EN.pdf" rel="noopener" target="_blank"></a><a class="btn" data-t="spanish" href="CV_ES.pdf" rel="noopener" target="_blank"></a></div></div></section></main>
+<section class="skills" id="expertise"><div class="wrap"><h2 data-t="expertise">Cómo trabajo</h2><div class="skillgrid"><article class="skill"><h3 data-t="skills1">Hidrología e hidráulica</h3><p data-t="method1">Simulo lluvias y crecidas para ver dónde se acumula el agua y comparar alternativas de obra.</p><p class="software">HEC-RAS · HEC-HMS · EPA SWMM · HydroBID Flood · HEC-SSP · Storm &amp; Sanitary Analysis</p></article><article class="skill"><h3 data-t="skills2">Proyecto y coordinación BIM</h3><p data-t="method2">Modelo el terreno y las redes en 3D para revisar pendientes, cruces y conexiones antes de preparar los planos.</p><p class="software">AutoCAD · Civil 3D · Revit · Navisworks · InfraWorks · Dynamo</p></article><article class="skill"><h3 data-t="skills3">Análisis geográfico</h3><p data-t="method3">Combino relevamientos, imágenes y datos de elevación para delimitar cuencas y ver por dónde escurre el agua.</p><p class="software">QGIS · ArcGIS Pro · Power BI</p></article></div></div></section>
+<section id="about"><div class="wrap aboutgrid"><aside class="about-brand"><img src="assets/logo.png" alt="EFFE Ingeniería"/><p data-t="brandline">EFFE Ingeniería es la marca con la que trabajo como consultor independiente.</p></aside><div><h2 data-t="about">Sobre mí</h2><p data-t="abouttext">Me recibí de ingeniero civil en la Universidad Nacional de La Plata en 2016. En el Ministerio de Infraestructura de la Provincia de Buenos Aires trabajé en proyectos de desagües urbanos y obras sobre ríos y arroyos.</p><p data-t="aboutmore">Después coordiné modelos BIM para proyectos de infraestructura en Estados Unidos y trabajé como consultor del BID en estudios de inundaciones en Mercedes y Bahía Blanca. Hoy, desde La Plata, formo parte del equipo de REGEN AEC y participo en proyectos de saneamiento y reúso de agua en Estados Unidos.</p><h3 data-t="education">Formación</h3><p data-t="degree">Ingeniero civil · Universidad Nacional de La Plata, 2016.</p><p data-t="master">Máster en Construction Project Management · Editeca, 2026. Programa completo, diploma en trámite.</p><p data-t="language">Español nativo · Inglés con nivel C2 en comprensión lectora y auditiva según EF SET.</p></div></div></section>
+<section class="skills" id="resume"><div class="wrap"><h2 data-t="cvtitle">Mi CV</h2><p class="sub" data-t="cvdesc">Podés descargar mi CV en español o en inglés.</p><div class="download-row"><a class="btn primary" data-t="english" href="Resume_EN.pdf?v=2" rel="noopener" target="_blank"></a><a class="btn" data-t="spanish" href="CV_ES.pdf?v=2" rel="noopener" target="_blank"></a></div></div></section></main>
 <footer id="contact"><div class="wrap"><h2 data-t="footer">Contacto</h2><p data-t="footerdesc">Si te interesa algún proyecto o querés que trabajemos juntos, escribime.</p><div class="download-row"><a class="btn" href="mailto:fferro@effeingenieria.com">fferro@effeingenieria.com</a><a class="btn" href="tel:+5492216903793">+54 9 221 690 3793</a><a class="btn" data-t="contact" href="https://www.linkedin.com/in/franferro"></a></div><p><small data-t="source">Francisco Ferro Despres · EFFE Ingeniería · La Plata, Argentina</small></p></div></footer><dialog id="lightbox" aria-labelledby="caption"><div class="toolbar"><span id="counter"></span><button id="close" type="button" data-t="close">Cerrar</button></div><img alt="" id="large"><div class="controls"><button id="prev" aria-label="Previous">←</button><p id="caption" aria-live="polite"></p><button id="next" aria-label="Next">→</button></div></dialog>
 <script>
 const projects=[
@@ -283,10 +291,10 @@ const projects=[
     "es": "Inundaciones en Mercedes",
     "role_en": "Independent hydraulic consultant · IDB / ADA",
     "role_es": "Consultor independiente en hidráulica · BID / ADA",
-    "desc_en": "I linked a 2D surface model with the storm sewer network to study heavy rainfall and flooding from the Luján River. Our team identified 23 flood hotspots.",
-    "desc_es": "Vinculé el modelo de escurrimiento superficial con el de la red pluvial para estudiar las lluvias intensas y las crecidas del río Luján. El equipo identificó 23 puntos críticos.",
-    "result_en": "I helped turn the simulations into flood hazard maps and estimates of potential economic losses.",
-    "result_es": "Con los resultados de las simulaciones, participé en la elaboración de mapas de peligro de inundación y en la estimación de pérdidas económicas.",
+    "desc_en": "I coupled a 2D surface flow model with the storm sewer network to study flooding from heavy rain and high water levels in the Luján River. I identified 23 flood hotspots across the city.",
+    "desc_es": "Vinculé el modelo de escurrimiento superficial con el de la red pluvial para analizar las inundaciones por lluvias intensas y crecidas del río Luján. Identifiqué 23 puntos críticos en la ciudad.",
+    "result_en": "I used the simulation results to map flood hazards and estimate potential economic losses.",
+    "result_es": "A partir de las simulaciones, elaboré mapas de peligro de inundación y estimé las pérdidas económicas potenciales.",
     "tools": "HydroBID Flood · EPA SWMM · HEC-HMS · HEC-RAS · HEC-SSP · QGIS · Civil 3D",
     "images": [
       {
@@ -315,7 +323,7 @@ const projects=[
     "role_es": "Especialista hidráulico · Ministerio de Infraestructura",
     "desc_en": "I modeled several channel layouts and mapped how each option would affect flooding along the river in Mercedes, Olivera and Luján.",
     "desc_es": "Comparé alternativas para aumentar la capacidad del cauce y estudié cómo cambiaban las áreas inundables en Mercedes, Olivera y Luján.",
-    "result_en": "I prepared drawings, quantity takeoffs and cost estimates for the first two phases of preliminary design. Both phases were later built.",
+    "result_en": "I prepared drawings, quantity takeoffs and cost estimates for the preliminary design of phases I and II. Both phases went out to bid and were built.",
     "result_es": "Participé en el anteproyecto de las etapas I y II. Preparé planos, cómputos y presupuestos para las obras que luego se licitaron y ejecutaron.",
     "tools": "HEC-RAS · HEC-HMS · Civil 3D · QGIS",
     "images": [
@@ -338,6 +346,86 @@ const projects=[
   },
   {
     "cat": "water",
+    "loc": "Bahía Blanca · Argentina",
+    "es": "Inundaciones en Bahía Blanca",
+    "en": "Flood modeling in Bahía Blanca",
+    "role_es": "Consultor independiente en hidráulica · BID / ADA",
+    "role_en": "Independent hydraulic consultant · IDB / ADA",
+    "desc_es": "Modelé cómo interactúan las crecidas del arroyo Napostá Grande, la lluvia sobre la ciudad y la red de desagües. Comparé tormentas de 5 y 100 años de recurrencia con una simulación del evento del 7 de marzo de 2025.",
+    "desc_en": "I modeled how flows from the Napostá Grande watershed combine with rainfall and storm drainage in the city. I compared 5- and 100-year design storms with a simulation of the March 7, 2025 flood.",
+    "result_es": "Vinculé el modelo hidráulico 2D con la red pluvial en EPA SWMM. Elaboré mapas de profundidades y velocidades máximas y analicé el funcionamiento del canal Maldonado y del tramo entubado del Napostá.",
+    "result_en": "I linked a 2D flood model to the storm sewer network in EPA SWMM, mapped peak depths and velocities, and assessed flows through the Maldonado Canal and the enclosed reach of the Napostá Grande.",
+    "tools": "HydroBID Flood · EPA SWMM · HEC-HMS · QGIS",
+    "images": [
+      {
+        "src": "assets/bahia-e100.webp",
+        "es": "Profundidades máximas simuladas para una tormenta de 100 años de recurrencia",
+        "en": "Modeled peak flood depths for the 100-year design storm"
+      },
+      {
+        "src": "assets/bahia-e5.webp",
+        "es": "Profundidades máximas simuladas para una tormenta de 5 años de recurrencia",
+        "en": "Modeled peak flood depths for the 5-year design storm"
+      },
+      {
+        "src": "assets/bahia-marzo.webp",
+        "es": "Profundidades máximas simuladas para el evento del 7 de marzo de 2025",
+        "en": "Simulated peak water depths for the March 7, 2025 flood"
+      },
+      {
+        "src": "assets/bahia-velocidades.webp",
+        "es": "Velocidades máximas simuladas para la tormenta de 100 años de recurrencia",
+        "en": "Peak flow velocities for the 100-year design storm"
+      },
+      {
+        "src": "assets/bahia-malla.webp",
+        "es": "Detalle de la malla de cálculo en la zona urbana",
+        "en": "Detail of the computational mesh in the urban area"
+      },
+      {
+        "src": "assets/bahia-perfil.webp",
+        "es": "Perfil longitudinal del entubamiento del Napostá en EPA SWMM · Escenario de 100 años",
+        "en": "EPA SWMM profile of the enclosed reach of the Napostá Grande · 100-year scenario"
+      }
+    ]
+  },
+  {
+    "cat": "civil",
+    "loc": "Argentina",
+    "en": "Residential site design and drainage",
+    "es": "Calles y desagües en urbanizaciones",
+    "role_en": "Hydraulics and BIM specialist",
+    "role_es": "Especialista en hidráulica y BIM",
+    "desc_en": "For residential projects, I trace runoff and check outlet elevations before laying out streets and sizing storm drains.",
+    "desc_es": "En los proyectos de loteos, analizo las pendientes del terreno y los puntos de descarga antes de definir la traza de las calles y dimensionar los desagües.",
+    "result_en": "My work ranges from early drainage studies to plans and profiles for permitting and construction.",
+    "result_es": "Según la etapa del proyecto, preparo desde el estudio de factibilidad hidráulica hasta los planos y perfiles para la obra.",
+    "tools": "Civil 3D · Revit · HEC-HMS · HEC-RAS · EPA SWMM · QGIS",
+    "images": [
+      {
+        "src": "assets/urban-street.webp",
+        "es": "Modelo de calle y veredas",
+        "en": "Street and sidewalk model"
+      },
+      {
+        "src": "assets/urban-design.webp",
+        "es": "Modelo 3D de una urbanización y su red vial",
+        "en": "Site model showing lots and street layout"
+      },
+      {
+        "src": "assets/urban-inlet.webp",
+        "es": "Detalle de un sumidero junto al cordón",
+        "en": "Curb inlet detail"
+      },
+      {
+        "src": "assets/urban-drainage.webp",
+        "es": "Alcantarilla en un acceso vehicular",
+        "en": "Culvert beneath a driveway"
+      }
+    ]
+  },
+  {
+    "cat": "water",
     "loc": "Malvinas Argentinas · Argentina",
     "en": "Storm drainage in Malvinas Argentinas",
     "es": "Desagües pluviales en Malvinas Argentinas",
@@ -345,7 +433,7 @@ const projects=[
     "role_es": "Especialista hidráulico · Ministerio de Infraestructura",
     "desc_en": "I designed the storm sewer network and compared flood extents under existing conditions and with the proposed drains in place.",
     "desc_es": "Diseñé la red pluvial y simulé cómo se distribuiría el agua en las calles con y sin la obra. Los mapas muestran la diferencia entre ambos escenarios.",
-    "result_en": "I developed the 3D model and construction documents. The project went out to bid and was built.",
+    "result_en": "I prepared the 3D model and construction documents. The drainage system has since been built.",
     "result_es": "Preparé el modelo 3D y la documentación del proyecto ejecutivo. La obra se licitó y se construyó.",
     "tools": "Civil 3D · QGIS · Storm & Sanitary Analysis · EPA SWMM",
     "images": [
@@ -367,34 +455,18 @@ const projects=[
     ]
   },
   {
-    "cat": "civil",
-    "loc": "Argentina",
-    "en": "Drainage and utilities for new neighborhoods",
-    "es": "Infraestructura para urbanizaciones",
-    "role_en": "Hydraulic and BIM specialist",
-    "role_es": "Especialista hidráulico y BIM",
-    "desc_en": "For residential developments, I start by tracing runoff across the site and checking where it can discharge. That analysis informs the street grading and utility layout.",
-    "desc_es": "Antes de definir la traza de las calles, estudio las pendientes del terreno, los sectores inundables y los puntos de descarga. Con esa información proyecto los desagües y las redes de servicios.",
-    "result_en": "My work ranges from early drainage studies to plans and profiles for permitting and construction.",
-    "result_es": "Según la etapa del proyecto, preparo desde el estudio de factibilidad hidráulica hasta los planos y perfiles para la obra.",
-    "tools": "Civil 3D · Revit · HEC-HMS · HEC-RAS · EPA SWMM · QGIS",
-    "images": [
-      {
-        "src": "assets/urban-design.webp",
-        "es": "Modelo 3D de una urbanización y su red vial",
-        "en": "Site model showing lots and street layout"
-      },
-      {
-        "src": "assets/urban-street.webp",
-        "es": "Modelo de calle y veredas",
-        "en": "Street and sidewalk model"
-      },
-      {
-        "src": "assets/urban-drainage.webp",
-        "es": "Alcantarilla en un acceso vehicular",
-        "en": "Culvert beneath a driveway"
-      }
-    ]
+    "cat": "water",
+    "loc": "Malvinas Argentinas · Argentina",
+    "es": "Cuenco regulador del arroyo Claro",
+    "en": "Flood detention on Arroyo Claro",
+    "role_es": "Consultor independiente en hidráulica",
+    "role_en": "Independent hydraulic consultant",
+    "desc_es": "Estudié la cuenca del arroyo Claro y proyecté un cuenco regulador para almacenar temporalmente parte del caudal de crecida y reducir el pico aguas abajo.",
+    "desc_en": "I studied the Arroyo Claro watershed and designed a detention basin to temporarily store floodwater and reduce peak flows downstream.",
+    "result_es": "Modelé el cuenco en HEC-RAS y definí la geometría de la presa y el vertedero. Comparé los niveles de agua a lo largo del cauce para evaluar la alternativa propuesta.",
+    "result_en": "I modeled the basin in HEC-RAS, developed the dam and spillway geometry, and compared water surface profiles along the channel to assess the proposed design.",
+    "tools": "HEC-HMS · HEC-RAS · QGIS · Civil 3D · AutoCAD",
+    "images": []
   },
   {
     "cat": "bim",
@@ -408,7 +480,13 @@ const projects=[
     "result_en": "I coordinated storm, sanitary, water, fire protection and electrical systems at LOD 350.",
     "result_es": "Coordiné los modelos de desagües pluviales, cloacas, agua, protección contra incendios y electricidad hasta LOD 350.",
     "tools": "Revit · Civil 3D · Navisworks · Bluebeam · Dynamo · Procore · Autodesk Docs",
-    "images": []
+    "images": [
+      {
+        "src": "assets/bim-servicios.webp",
+        "es": "Detalle de las redes exteriores y sus conexiones con el edificio",
+        "en": "Detail of site utilities and building connections"
+      }
+    ]
   },
   {
     "cat": "bim",
@@ -422,7 +500,13 @@ const projects=[
     "result_en": "I carried the agreed changes through to the coordinated LOD 350 site model.",
     "result_es": "Incorporé los cambios al modelo coordinado de infraestructura, con un nivel de desarrollo LOD 350.",
     "tools": "Revit · Civil 3D · Navisworks · Bluebeam · Dynamo",
-    "images": []
+    "images": [
+      {
+        "src": "assets/bim-cruces.webp",
+        "es": "Cruces de redes a distintas cotas en el modelo coordinado",
+        "en": "Utility crossings at different elevations in the coordinated model"
+      }
+    ]
   },
   {
     "cat": "bim",
@@ -436,7 +520,13 @@ const projects=[
     "result_en": "I delivered LOD 250 models and supporting drawings for design review.",
     "result_es": "Preparé modelos LOD 250 y la documentación técnica para la revisión del equipo.",
     "tools": "Revit · Civil 3D · Navisworks · Bluebeam · Dynamo · Power BI",
-    "images": []
+    "images": [
+      {
+        "src": "assets/bim-oficinas.webp",
+        "es": "Detalle del trazado de las redes del complejo de oficinas",
+        "en": "Utility routing detail from the office site model"
+      }
+    ]
   },
   {
     "cat": "civil",
@@ -450,7 +540,13 @@ const projects=[
     "result_en": "I used the InfraWorks model to produce still views and an animated tour of the area.",
     "result_es": "A partir del modelo de InfraWorks preparé vistas y una animación del recorrido por el sector.",
     "tools": "InfraWorks · Twinmotion · Civil 3D · Revit · QGIS",
-    "images": []
+    "images": [
+      {
+        "src": "assets/entorno-urbano.webp",
+        "es": "Vista del predio sin el edificio del centro comercial",
+        "en": "Rendering of the site with the shopping center removed"
+      }
+    ]
   }
 ];
 const tr={
@@ -468,7 +564,7 @@ const tr={
     "areas": "Technical disciplines",
     "countries": "Projects in Argentina and the U.S.",
     "work": "Selected projects",
-    "workdesc": "My work spans flood studies in Buenos Aires Province and site utility coordination for U.S. design teams.",
+    "workdesc": "My projects range from flood studies in Buenos Aires Province to utility coordination for U.S. engineering teams.",
     "all": "All projects",
     "water": "Water resources",
     "civil": "Site development",
@@ -481,41 +577,42 @@ const tr={
     "skills2": "Civil design and BIM",
     "skills3": "Geospatial analysis",
     "about": "About me",
-    "abouttext": "I graduated from the National University of La Plata in 2016 and started my career at the Ministry of Infrastructure in Buenos Aires Province. My early projects focused on urban drainage and river engineering.",
+    "abouttext": "I graduated from the National University of La Plata in 2016. At the Ministry of Infrastructure in Buenos Aires Province, I designed storm drains and worked on river improvement projects.",
     "education": "Education",
-    "master": "Master’s program in Construction Project Management · Editeca, 2026. Coursework complete, diploma pending.",
+    "master": "Master’s program in Construction Project Management · Editeca, 2026. Program completed, diploma pending.",
     "degree": "Civil Engineering · National University of La Plata, 2016.",
-    "language": "Native Spanish · English (EF SET C2 in reading and listening).",
+    "language": "Native Spanish · EF SET C2 in English reading and listening.",
     "footer": "Get in touch",
     "footerdesc": "I’d be happy to talk about a project you saw here or a role on your team.",
     "source": "Francisco Ferro Despres · EFFE Ingeniería · La Plata, Argentina",
-    "nav5": "Résumé",
-    "cvtitle": "Résumé",
-    "cvdesc": "My work history, education and technical skills are available in English and Spanish.",
-    "english": "English résumé (PDF)",
+    "nav5": "Resume",
+    "cvtitle": "Resume",
+    "cvdesc": "You can download my resume in English or Spanish.",
+    "english": "English resume (PDF)",
     "spanish": "Spanish CV (PDF)",
     "heroRole": "Water resources and civil infrastructure",
     "brandline": "I run my independent consulting practice under the name EFFE Ingeniería.",
     "method1": "I model rainfall, runoff and river flows to locate flooding and compare design options.",
-    "method2": "I bring grading and utilities into one model to check slopes, crossings and tie-ins before issuing drawings.",
+    "method2": "I bring grading and utilities together in a single model to check slopes, crossings and tie-ins before issuing drawings.",
     "method3": "I use survey data, imagery and elevation models to delineate watersheds and trace flow paths.",
-    "aboutmore": "I later coordinated BIM models at ENG and worked with the Inter-American Development Bank on flood studies in Mercedes and Bahía Blanca. I now work remotely from La Plata with REGEN AEC on wastewater and water reuse projects in the United States.",
+    "aboutmore": "I later coordinated BIM models for U.S. infrastructure projects and worked as a consultant for the Inter-American Development Bank on flood studies in Mercedes and Bahía Blanca. Today, I work remotely from La Plata with REGEN AEC on wastewater and water reuse projects in the United States.",
     "more": "Project details",
     "less": "Hide details",
     "close": "Close",
     "prev": "Previous",
     "next": "Next",
-    "photo": "Enlarge image",
+    "photo": "Open gallery",
     "menu": "Menu",
     "statsTech": "Hydraulics · BIM · GIS",
     "statsGeo": "Argentina and the U.S.",
     "geo": "Project locations",
     "navTitle": "Main navigation",
     "skip": "Skip to projects",
-    "cv": "View résumé",
+    "cv": "View my resume",
     "location": "La Plata, Argentina",
     "projectLabel": "Projects",
-    "desc": "Francisco Ferro Despres is a civil engineer based in Argentina. Explore his flood modeling, stormwater design and BIM coordination work in Argentina and the United States."
+    "desc": "Francisco Ferro Despres is a civil engineer based in Argentina. Explore his flood modeling, stormwater design and BIM coordination work in Argentina and the United States.",
+    "onePhoto": "Enlarge image"
   },
   "es": {
     "nav1": "Proyectos",
@@ -544,31 +641,31 @@ const tr={
     "skills2": "Proyecto y coordinación BIM",
     "skills3": "Análisis geográfico",
     "about": "Sobre mí",
-    "abouttext": "Me recibí de ingeniero civil en la Universidad Nacional de La Plata en 2016. Empecé en el Ministerio de Infraestructura de la Provincia de Buenos Aires, donde trabajé en desagües urbanos y obras sobre ríos y arroyos.",
+    "abouttext": "Me recibí de ingeniero civil en la Universidad Nacional de La Plata en 2016. En el Ministerio de Infraestructura de la Provincia de Buenos Aires trabajé en proyectos de desagües urbanos y obras sobre ríos y arroyos.",
     "education": "Formación",
     "master": "Máster en Construction Project Management · Editeca, 2026. Programa completo, diploma en trámite.",
     "degree": "Ingeniero civil · Universidad Nacional de La Plata, 2016.",
-    "language": "Español nativo · Inglés (EF SET C2 en comprensión lectora y auditiva).",
+    "language": "Español nativo · Inglés con nivel C2 en comprensión lectora y auditiva según EF SET.",
     "footer": "Contacto",
     "footerdesc": "Si te interesa algún proyecto o querés que trabajemos juntos, escribime.",
     "source": "Francisco Ferro Despres · EFFE Ingeniería · La Plata, Argentina",
     "nav5": "CV",
     "cvtitle": "Mi CV",
-    "cvdesc": "Podés consultar mi experiencia y formación en los dos idiomas.",
+    "cvdesc": "Podés descargar mi CV en español o en inglés.",
     "english": "CV en inglés (PDF)",
     "spanish": "CV en español (PDF)",
     "heroRole": "Hidráulica, infraestructura y BIM",
     "brandline": "EFFE Ingeniería es la marca con la que trabajo como consultor independiente.",
     "method1": "Simulo lluvias y crecidas para ver dónde se acumula el agua y comparar alternativas de obra.",
     "method2": "Modelo el terreno y las redes en 3D para revisar pendientes, cruces y conexiones antes de preparar los planos.",
-    "method3": "Cruzo relevamientos, imágenes y datos de elevación para delimitar cuencas y trazar recorridos de escurrimiento.",
-    "aboutmore": "Después coordiné modelos BIM en ENG y trabajé como consultor del BID en estudios de inundaciones en Mercedes y Bahía Blanca. Hoy, desde La Plata, formo parte del equipo de REGEN AEC y participo en proyectos de saneamiento y reúso de agua en Estados Unidos.",
+    "method3": "Combino relevamientos, imágenes y datos de elevación para delimitar cuencas y ver por dónde escurre el agua.",
+    "aboutmore": "Después coordiné modelos BIM para proyectos de infraestructura en Estados Unidos y trabajé como consultor del BID en estudios de inundaciones en Mercedes y Bahía Blanca. Hoy, desde La Plata, formo parte del equipo de REGEN AEC y participo en proyectos de saneamiento y reúso de agua en Estados Unidos.",
     "more": "Ver detalles",
     "less": "Cerrar detalles",
     "close": "Cerrar",
     "prev": "Anterior",
     "next": "Siguiente",
-    "photo": "Ampliar imagen",
+    "photo": "Abrir galería",
     "menu": "Menú",
     "statsTech": "Hidráulica · BIM · SIG",
     "statsGeo": "Argentina y EE. UU.",
@@ -578,7 +675,8 @@ const tr={
     "cv": "Ver mi CV",
     "location": "La Plata, Argentina",
     "projectLabel": "Proyectos",
-    "desc": "Soy Francisco Ferro Despres, ingeniero civil en La Plata. Mis proyectos de hidráulica, desagües pluviales, infraestructura y coordinación BIM en Argentina y Estados Unidos."
+    "desc": "Soy Francisco Ferro Despres, ingeniero civil en La Plata. Mis proyectos de hidráulica, desagües pluviales, infraestructura y coordinación BIM en Argentina y Estados Unidos.",
+    "onePhoto": "Ampliar imagen"
   }
 };
 const $=s=>document.querySelector(s);
@@ -591,6 +689,7 @@ function gallery(i,j){
  const photos=projects[i].images;
  frame=(j+photos.length)%photos.length;
  const photo=photos[frame];
+ $('.controls').classList.toggle('single',photos.length===1);
  $('#large').src=photo.src;
  $('#large').alt=photo[lang];
  $('#caption').textContent=photo[lang];
@@ -603,7 +702,7 @@ function draw(){
  const expanded=new Set([...document.querySelectorAll('details[open]')].map(x=>x.id));
  $('#cards').innerHTML=projects.map((p,i)=>{
  if(filter!=='all'&&p.cat!==filter)return '';
- const pic=(im,j,cover)=>`<button class="${cover?'cover-button':'thumb'}" data-img="${i}:${j}" aria-label="${t.photo} · ${im[lang]}"><img loading="${cover?'eager':'lazy'}" decoding="async" class="${cover?'cover':''}" src="${im.src}" alt="${cover?im[lang]:''}"></button>`;
+ const pic=(im,j,cover)=>`<button class="${cover?'cover-button':'thumb'}" data-img="${i}:${j}" aria-label="${cover&&p.images.length>1?t.photo:t.onePhoto} · ${im[lang]}"><img loading="${cover&&i<4?'eager':'lazy'}" decoding="async" class="${cover?'cover':''}" src="${im.src}" alt="${cover?im[lang]:''}">${cover&&p.images.length>1?`<span class="counter" aria-hidden="true">${p.images.length}</span>`:''}</button>`;
  return `<article class="project ${p.images.length?'':'plain'}">
  ${p.images.length?pic(p.images[0],0,true):''}
  <div class="content"><div class="meta">${lang==='es'?p.loc.replace('United States','Estados Unidos'):p.loc} · ${t[p.cat]}</div>
@@ -641,6 +740,6 @@ $('#close').onclick=()=>dialog.close();
 $('#prev').onclick=()=>gallery(current,frame-1);
 $('#next').onclick=()=>gallery(current,frame+1);
 dialog.onclick=ev=>{if(ev.target===dialog){const b=dialog.getBoundingClientRect();if(ev.clientX<b.left||ev.clientX>b.right||ev.clientY<b.top||ev.clientY>b.bottom)dialog.close()}};
-document.addEventListener('keydown',ev=>{if(ev.key==='Escape')menu(false);if(!dialog.open)return;if(ev.key==='ArrowLeft')gallery(current,frame-1);if(ev.key==='ArrowRight')gallery(current,frame+1)});
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&$('#links').classList.contains('open')){menu(false);$('#menu').focus()}if(!dialog.open)return;if(ev.key==='ArrowLeft')gallery(current,frame-1);if(ev.key==='ArrowRight')gallery(current,frame+1)});
 render();
 </script></body></html>
