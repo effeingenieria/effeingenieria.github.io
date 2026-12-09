@@ -1,5 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://www.effeingenieria.com/</loc><xhtml:link rel="alternate" hreflang="es" href="https://www.effeingenieria.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.effeingenieria.com/en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.effeingenieria.com/"/></url>
-  <url><loc>https://www.effeingenieria.com/en.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://www.effeingenieria.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.effeingenieria.com/en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.effeingenieria.com/"/></url>
+  <url>
+    <loc>https://www.effeingenieria.com/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.effeingenieria.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.effeingenieria.com/en.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.effeingenieria.com/" />
+  </url>
+  <url>
+    <loc>https://www.effeingenieria.com/en.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.effeingenieria.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.effeingenieria.com/en.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.effeingenieria.com/" />
+  </url>
+  <url>
+    <loc>https://www.effeingenieria.com/estudios-hidrologicos-hidraulicos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.effeingenieria.com/estudios-hidrologicos-hidraulicos.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.effeingenieria.com/flood-modeling.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.effeingenieria.com/estudios-hidrologicos-hidraulicos.html" />
+  </url>
+  <url>
+    <loc>https://www.effeingenieria.com/flood-modeling.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.effeingenieria.com/estudios-hidrologicos-hidraulicos.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.effeingenieria.com/flood-modeling.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.effeingenieria.com/estudios-hidrologicos-hidraulicos.html" />
+  </url>
+  <url>
+    <loc>https://www.effeingenieria.com/proyecto-desagues-pluviales.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.effeingenieria.com/proyecto-desagues-pluviales.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.effeingenieria.com/stormwater-drainage-design.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.effeingenieria.com/proyecto-desagues-pluviales.html" />
+  </url>
+  <url>
+    <loc>https://www.effeingenieria.com/stormwater-drainage-design.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.effeingenieria.com/proyecto-desagues-pluviales.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.effeingenieria.com/stormwater-drainage-design.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.effeingenieria.com/proyecto-desagues-pluviales.html" />
+  </url>
+  <url>
+    <loc>https://www.effeingenieria.com/coordinacion-bim-infraestructura.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.effeingenieria.com/coordinacion-bim-infraestructura.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.effeingenieria.com/civil-bim-coordination.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.effeingenieria.com/coordinacion-bim-infraestructura.html" />
+  </url>
+  <url>
+    <loc>https://www.effeingenieria.com/civil-bim-coordination.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.effeingenieria.com/coordinacion-bim-infraestructura.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.effeingenieria.com/civil-bim-coordination.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.effeingenieria.com/coordinacion-bim-infraestructura.html" />
+  </url>
 </urlset>
